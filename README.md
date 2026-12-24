@@ -15,8 +15,8 @@ Aiming for a career in **robotics engineering** — cybersecurity stays as a hob
 |---|---|---|
 | [Project_Procedural_Playtime](https://github.com/BeraFikret/Project_Procedural_Playtime) | Procedurally generated, endless underground lab sandbox — chunk-based world, deep shafts, rooms and corridors | Unity, C# |
 | [documentReader](https://github.com/BeraFikret/documentReader) | Extracts fields from PDF/CSV documents and shows where each value was read from; config-driven, works without any LLM | Python |
-| ProofReview | Solana hackathon project: verifiable review system where only real buyers can post reviews — I built the backend | Solana, Anchor, Rust |
-| [Walogamejam](https://github.com/mert-bayram/Walogamejam) | Team game jam entry — I handled the Unity/coding side | Unity, C# |
+| [ProofReview](https://github.com/BeraFikret/proofreview) | Dev3pack Solana Hackathon: tamper-evident product reviews with on-chain fingerprints — I built the backend | Solana, Anchor, Rust |
+| [SoulForest](https://github.com/mert-bayram/SoulForest) | 1–4 player co-op survival game, built in two days at Bursa Game Jam 2026 — 🏆 Best Music award. I worked on the Unity/coding side | Unity, C# |
 
 ## 📜 Certificates
 
@@ -31,7 +31,7 @@ Aiming for a career in **robotics engineering** — cybersecurity stays as a hob
 
 - **TEKNOFEST** — member of team ASTRA
 - **Solana Hackathon** — ProofReview (backend and presentation)
-- **Walogamejam** — game jam with a team
+- **Bursa Game Jam 2026** — SoulForest, 🏆 Best Music award
 
 ## 🧰 Tech
 
