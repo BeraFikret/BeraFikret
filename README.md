@@ -24,7 +24,7 @@ Aiming for a career in **robotics engineering** — cybersecurity stays as a hob
 |---|---|---|---|
 | <img src="https://images.credly.com/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/linkedin_thumb_I2CS__1_.png" width="70"> | **Introduction to Cybersecurity** | Cisco Networking Academy | [Verify](https://www.credly.com/badges/2dafec0b-a3f6-4756-9550-69d7365c230e/public_url) · [PDF](certificates/I2CSUpdate20261220-20-5u3kq9.pdf) |
 | <img src="https://images.credly.com/images/fce226c2-0f13-4e17-b60c-24fa6ffd88cb/linkedin_thumb_Intro2IoT.png" width="70"> | **Introduction to IoT** | Cisco Networking Academy | [Verify](https://www.credly.com/badges/6d662295-d374-4208-b728-27794c9ba168/public_url) · [PDF](certificates/IntrotoIoTUpdate20261223-20-o2vtme.pdf) |
-<!-- Third certificate: add a row here once earned -->
+| 🤖 | **Yapay Zeka Zirvesi'26** (AI Summit '26, participation) | Bursa Uludağ University AI Community | [Verify](https://credsverse.com/credentials/9be85e62-189a-4bbe-ac8c-be1007615d12?preview=1) · [PDF](certificates/9be85e62-189a-4bbe-ac8c-be1007615d12.pdf) |
 
 
 ## 🏆 Teams & Events
@@ -32,6 +32,7 @@ Aiming for a career in **robotics engineering** — cybersecurity stays as a hob
 - **TEKNOFEST** — member of team ASTRA
 - **Solana Hackathon** — ProofReview (backend and presentation)
 - **Bursa Game Jam 2026** — SoulForest, 🏆 Best Music award
+- **Yapay Zeka Zirvesi'26** — AI summit by the BUÜ AI Community (Nov 2026)
 
 ## 🧰 Tech
 
